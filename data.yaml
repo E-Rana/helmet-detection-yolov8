@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['helmet', 'no_helmet']
+
+roboflow:
+  workspace: ranas-workspace-qsgty
+  project: hard_hat_detection-qonn6
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/ranas-workspace-qsgty/hard_hat_detection-qonn6/dataset/1

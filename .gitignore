@@ -1,0 +1,8 @@
+*.pt
+venv/
+.vs/
+runs/
+test/
+train/
+valid/
+ihlal_goruntuleri/
